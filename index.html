@@ -83,7 +83,7 @@ function sound(){let on=state.sound;music.muted=!on;let el=$('#sound');el.title=
 $('#sound').onclick=()=>{state.sound=!state.sound;sound()};sound()
 function render(){
 let males=names.filter(p=>p.sex==='Nam').length
-$('#mix').hidden=!!tab;$('#mix').textContent=males+' nam · '+(names.length-males)
+$('#mix').hidden=!!tab;$('#mix').textContent=males+' nam · '+(names.length-males) +' nữ '
 save();canvas.style.transform='';draw(names)
 $('#people').innerHTML=users+'Danh sách <small>'+names.length+'</small>';$('#results').innerHTML=icon('M4 5H20V21H4ZM8 3V7M16 3V7M8 12L11 15L16 10')+'Cặp xe <small>'+pairs.length+'</small>'
 $('#people').className=tab?'':'active';$('#results').className=tab?'active':''
